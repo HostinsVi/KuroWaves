@@ -1,0 +1,32 @@
+.navbar {
+  display: flex;
+  width: 100%;
+  align-items: center; /* Center the navigation items vertically */
+  background-color: #222432;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+
+
+.navbar-site-title {
+  padding: 16px;
+  background-color: #694C00;
+  border-right: 2px solid black;
+}
+
+.navbar-site-title, li a {
+  color: white;
+  text-decoration: none;
+}
+
+li a:hover {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+ul {
+  display: flex;
+  gap: 15px;
+  list-style-type: none;
+}
