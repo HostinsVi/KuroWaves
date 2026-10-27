@@ -1,46 +1,46 @@
 const routingCardsArray = [
   {
-    text: "characters",
+    text: "Characters",
     image: "/src/assets/images/Emote1.png",
     link: "/characters"
   },
   {
-    text: "tier list",
+    text: "Tier List",
     image: "/src/assets/images/Emote2.png",
     link: "/tier-list"
   },
   {
-    text: "echoes",
+    text: "Echoes",
     image: "/src/assets/images/Emote3.png",
     link: "/echoes"
   },
   {
-    text: "weapons",
+    text: "Weapons",
     image: "/src/assets/images/Emote4.png",
     link: "/weapons"
   },
   {
-    text: "items",
+    text: "Items",
     image: "/src/assets/images/Emote5.png",
     link: "/items"
   },
   {
-    text: "game guide",
+    text: "Guide",
     image: "/src/assets/images/Emote6.png",
     link: "/guide"
   },
   {
-    text: "map",
+    text: "Map",
     image: "/src/assets/images/Emote7.png",
     link: "/map"
   },
   {
-    text: "codes",
+    text: "Codes",
     image: "/src/assets/images/Emote8.png",
     link: "/codes"
   },
   {
-    text: "builder",
+    text: "Builder",
     image: "/src/assets/images/Emote9.png",
     link: "/builder"
   }

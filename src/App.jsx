@@ -15,9 +15,10 @@ function App() {
       <main className="app-main">
         <h1>Wuthering Waves <span className="highlight">Database & Wiki</span></h1>
         <p>
-          The most comprehensive Wuthering Waves database and wiki 
+          The second most comprehensive Wuthering Waves database and wiki 
           with all information on characters and their builds, echoes, 
-          items, weapons, a tier list and much more.
+          items, weapons, a tier list and much more. Other dude made it first,
+          we just copied it for uni lul.
         </p>
         <div className="cards-container">
          <RoutingCards />

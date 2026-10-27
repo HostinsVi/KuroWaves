@@ -1,6 +1,6 @@
 import routingCardsArray from "../data/routingCards.js";
 import "../styles/routingCards.css";
-
+import { Link } from "react-router";
 
 export default function RoutingCards() {  
 
@@ -11,7 +11,7 @@ export default function RoutingCards() {
           <img src={card.image} alt={card.text} />
         </div>
         <div className="routing-card-text">
-          <a href={card.link}>{card.text}</a>
+          <Link to={card.link}>{card.text}</Link>
         </div>
       </div>
     ))

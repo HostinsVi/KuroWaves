@@ -1,14 +1,15 @@
 import routingCardsArray from "../data/routingCards.js";
 import "../styles/navbar.css";
+import { Link } from "react-router";
 
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <a href="/" className="navbar-site-title">KuroWaves</a>
+      <Link to="/" className="navbar-site-title">KuroWaves</Link>
       <ul>
         {routingCardsArray.map((card, index) => (
           <li key={index}>
-            <a href={card.link}>{card.text}</a>
+            <Link to={card.link}>{card.text}</Link>
           </li>
         ))}
       </ul>

@@ -3,20 +3,20 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
 import {createBrowserRouter, RouterProvider} from "react-router";
-import { Characters } from "./pages/characters.jsx";
+import { Characters, Tierlist, Echoes, Weapons, Items, Guide, Map, Codes, Builder } from "./pages/index.js";
 
 const router = createBrowserRouter([
   {path: "/",element: <App />},
   {path: "/characters",element: <Characters />},
-  {path: "/tier-list",element: <div>Tier List Page</div>},
-  {path: "/echoes",element: <div>Echoes Page</div>},
-  {path: "/weapons",element: <div>Weapons Page</div>},
-  {path: "/items",element: <div>Items Page</div>},
-  {path: "/guide",element: <div>Guide Page</div>},
-  {path: "/map",element: <div>Map Page</div>},
-  {path: "/codes",element: <div>Codes Page</div>},
-  {path: "/builder",element: <div>Builder Page</div>},
-  {path: "*",element: <div>404 Not Found</div>},
+  {path: "/tier-list",element: <Tierlist />},
+  {path: "/echoes",element: <Echoes />},
+  {path: "/weapons",element: <Weapons />},
+  {path: "/items",element: <Items />},
+  {path: "/guide",element: <Guide />},
+  {path: "/map",element: <Map />},
+  {path: "/codes",element: <Codes />},
+  {path: "/builder",element: <Builder />},
+  {path: "*",element: <div>404 Not Found</div>}
 ]);
 
 
