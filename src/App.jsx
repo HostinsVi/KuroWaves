@@ -3,6 +3,7 @@ import './App.css'
 import Navbar from './components/Navbar'
 import RoutingCards from './components/RoutingCards'
 
+
 function App() {
   const [count, setCount] = useState(0)
 
@@ -12,10 +13,18 @@ function App() {
         <Navbar />
       </header>
       <main className="app-main">
-        <RoutingCards />
+        <h1>Wuthering Waves <span className="highlight">Database & Wiki</span></h1>
+        <p>
+          The most comprehensive Wuthering Waves database and wiki 
+          with all information on characters and their builds, echoes, 
+          items, weapons, a tier list and much more.
+        </p>
+        <div className="cards-container">
+         <RoutingCards />
+        </div>
       </main>
     </div>
   )
 }
 
-export default App
+export default App;

@@ -13,7 +13,25 @@
 
 .app-main {
   display: flex;
+  flex-direction: column;
   justify-content: center;
+  text-align: center;
+  margin-top: 50px;
+  border: 1px solid red;
+  border-radius: 10px;
   background-color: black;
-    border: 1px solid red;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  justify-items: center;
+  margin: 0 auto;
+  margin-top: 20px;
+  width: 90%;
+  background-color: white;
+}
+
+.highlight {
+  color: #FFD464;
 }

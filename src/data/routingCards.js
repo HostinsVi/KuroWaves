@@ -12,7 +12,7 @@ const routingCardsArray = [
   {
     text: "echoes",
     image: "/src/assets/images/Emote3.png",
-    link: "/echos"
+    link: "/echoes"
   },
   {
     text: "weapons",

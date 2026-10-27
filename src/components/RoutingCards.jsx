@@ -1,5 +1,7 @@
 import routingCardsArray from "../data/routingCards.js";
 import "../styles/routingCards.css";
+
+
 export default function RoutingCards() {  
 
   return (
@@ -15,3 +17,5 @@ export default function RoutingCards() {
     ))
   )
 }
+
+// needs router onClick(func) on img element
