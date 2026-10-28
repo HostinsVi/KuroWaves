@@ -1,10 +1,14 @@
 import { Link } from "react-router";
+import Navbar from "../components/Navbar";
 
 export function Builder() {
   return (
-    <div>
-      <h1>Builder Page</h1>
-      <p>This is the builder page.</p>
+    <div className="main-layout">
+      <Navbar />
+      <section className="section-header">
+        <h1>Wuthering Waves <span className="highlight">Builder Planner</span></h1>
+        <p>Try different builds and calculate stats.</p>
+      </section>
       <Link to="/">Go to Home</Link>
     </div>
   );

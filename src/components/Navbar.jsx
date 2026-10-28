@@ -1,10 +1,10 @@
 import routingCardsArray from "../data/routingCards.js";
-import "../styles/navbar.css";
+import "../styles/components/navbar.css";
 import { Link } from "react-router";
 
 export default function Navbar() {
   return (
-    <nav className="navbar">
+    <nav className="nav-container">
       <Link to="/" className="navbar-site-title">KuroWaves</Link>
       <ul>
         {routingCardsArray.map((card, index) => (

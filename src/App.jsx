@@ -1,28 +1,26 @@
 import { useState } from 'react'
 import './App.css'
-import Navbar from './components/Navbar'
-import RoutingCards from './components/RoutingCards'
+import Navbar from './components/Navbar.jsx'
+import RoutingCards from './components/RoutingCards.jsx'
 
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <div className="app-container">
-      <header className="nav-header">
-        <Navbar />
-      </header>
+    <div className="main-layout">
+      <Navbar />
       <main className="app-main">
-        <h1>Wuthering Waves <span className="highlight">Database & Wiki</span></h1>
-        <p>
-          The second most comprehensive Wuthering Waves database and wiki 
-          with all information on characters and their builds, echoes, 
-          items, weapons, a tier list and much more. Other dude made it first,
-          we just copied it for uni lul.
-        </p>
-        <div className="cards-container">
-         <RoutingCards />
-        </div>
+        <section className="section-header">
+          <h1>Wuthering Waves <span className="highlight">Database & Wiki</span></h1>
+          <p>
+            The second most comprehensive Wuthering Waves database and wiki 
+            with all information on characters and their builds, echoes, 
+            items, weapons, a tier list and much more. Other dude made it first,
+            we just copied it for uni lul.
+          </p>
+        </section>
+        <RoutingCards />
       </main>
     </div>
   )
