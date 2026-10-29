@@ -1,8 +1,10 @@
 import { Link } from "react-router";
 import "../styles/pages/characters.css";
 import Navbar from "../components/Navbar";
+import CharacterCards from "../components/CharacterCards.jsx";
 
-export function Characters() {
+
+const Characters = () => {
   return (
     <div className="main-layout">
       <Navbar />
@@ -35,6 +37,7 @@ export function Characters() {
           </select>
 
         </div>
+        <CharacterCards />
 
 
         <div className="description-container">

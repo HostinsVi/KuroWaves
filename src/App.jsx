@@ -3,8 +3,7 @@ import './App.css'
 import Navbar from './components/Navbar.jsx'
 import RoutingCards from './components/RoutingCards.jsx'
 
-
-function App() {
+const App = () => {
   const [count, setCount] = useState(0)
 
   return (

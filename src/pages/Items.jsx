@@ -1,8 +1,7 @@
 import {Link} from "react-router";
 import Navbar from "../components/Navbar";
 
-
-export function Items() {
+const Items = () => {
   return (
     <div className="main-layout">
       <Navbar />

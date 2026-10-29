@@ -2,7 +2,7 @@ import routingCardsArray from "../data/routingCards.js";
 import "../styles/components/routing-cards.css";
 import { Link } from "react-router";
 
-export default function RoutingCards() {  
+const RoutingCards = () => {  
 
   return (
     <div className="cards-container">
@@ -22,4 +22,6 @@ export default function RoutingCards() {
   )
 };
 
+
+export default RoutingCards;
 // needs router Link on entire container

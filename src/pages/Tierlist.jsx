@@ -2,7 +2,7 @@ import {Link} from "react-router";
 import Navbar from "../components/Navbar";
 
 
-export function Tierlist() {
+const Tierlist = () => {
   return (
     <div className="main-layout">
       <Navbar />

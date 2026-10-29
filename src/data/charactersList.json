@@ -1,0 +1,22 @@
+{
+  "characters": {
+    "carlotta": {
+      "name": "Carlotta",
+      "rarity": 5,
+      "element": "Ice",
+      "weapon": "Pistols"
+    },
+    "luna": {
+      "name": "Luna",
+      "rarity": 5,
+      "element": "Wind",
+      "weapon": "bow"
+    },
+    "sanhua": {
+      "name": "Sanhua",
+      "rarity": 4,
+      "element": "Ice",
+      "weapon": "Sword"
+    }
+  }
+}

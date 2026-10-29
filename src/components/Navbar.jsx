@@ -2,7 +2,7 @@ import routingCardsArray from "../data/routingCards.js";
 import "../styles/components/navbar.css";
 import { Link } from "react-router";
 
-export default function Navbar() {
+const Navbar = () => {
   return (
     <nav className="nav-container">
       <Link to="/" className="navbar-site-title">KuroWaves</Link>
@@ -17,3 +17,5 @@ export default function Navbar() {
     </nav>
   )
 }
+
+export default Navbar;
