@@ -6,7 +6,7 @@
   justify-content:space-between;
   align-items: center;
   border-radius: 8px;
-  background-color: #2A2D3E;
+  background-color: var(--bglight);
   overflow: hidden;
 }
 

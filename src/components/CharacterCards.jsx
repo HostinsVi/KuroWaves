@@ -1,7 +1,7 @@
 import "../styles/components/character-cards.css";
 import { Link } from "react-router";
 
-// import characters from "/src/data/charactersList.json";
+import clist from "/src/data/charactersList.json";
 // const jsonData = JSON.parse(characters);
 // console.log(jsonData);
 
@@ -9,20 +9,44 @@ import { Link } from "react-router";
 //  para criar os cards de personagens dinamicamente.
 //  ps: eu n sei usar json :)
 
+
+const keys = Object.keys(clist);
+
+
 const CharacterCards = () => {
   return (
     <div className="character-cards">
-      {/* {characters.characters.map((character, index) => (
-        <Link key={index} to={`/characters/${character.id}`} >
-          <div key={index} className="character-card">
-            <img src={character.image} alt={character.name} />
-            <h3>{character.name}</h3>
-            <p>{character.description}</p>
-          </div>
+    {Object.keys(clist).map((key, index) => {
+      return (
+        <Link to={`/characters/${key}`} key={index}>
+          <img src={clist[key].image} alt={clist[key].name} className="character-image" />             
         </Link>
-      ))} */}
+      );
+    })}
     </div>
   );
 }
 
 export default CharacterCards;
+
+    // const CharacterCards = () => {
+//   let htmlSum = '';
+//   for(let instance of keys) {
+//     htmlSum += `
+//       <Link to={`/character/${instance}`} key={instance}>
+//         <img src={clist[instance].image} alt={clist[instance].name} />
+//       </Link>
+//     `;
+//   }
+//   return htmlSum;
+// }
+
+// const CharacterCardsResult = () => {
+//   return (
+//     <div>
+//       {CharacterCards()}
+//     </div>
+//   )
+// }
+
+// export default CharacterCardsResult;

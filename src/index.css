@@ -4,6 +4,7 @@
 
 :root {
   --bg: #212332;
+  --bglight: #2A2D3E;
   --highlight: #FFD464;
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   
@@ -58,8 +59,14 @@ a {
   align-items: center;
 }
 
+button, select, input {
+  background-color: var(--bglight);
+  border:none;
+}
 
-
+button:hover {
+  cursor: pointer;
+}
 
 
 /* :root {

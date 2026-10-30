@@ -1,22 +1,23 @@
 {
-  "characters": {
-    "carlotta": {
-      "name": "Carlotta",
-      "rarity": 5,
-      "element": "Ice",
-      "weapon": "Pistols"
-    },
-    "luna": {
-      "name": "Luna",
-      "rarity": 5,
-      "element": "Wind",
-      "weapon": "bow"
-    },
-    "sanhua": {
-      "name": "Sanhua",
-      "rarity": 4,
-      "element": "Ice",
-      "weapon": "Sword"
-    }
+  "carlotta": {
+    "name": "Carlotta",
+    "rarity": 5,
+    "element": "Glacio",
+    "weapon": "Pistols",
+    "image": "/src/assets/images/full/CarlottaFull.png"
+  },
+  "Iuno": {
+    "name": "Iuno",
+    "rarity": 5,
+    "element": "Aero",
+    "weapon": "bow",
+    "image": "/src/assets/images/full/IunoFull.png"
+  },
+  "sanhua": {
+    "name": "Sanhua",
+    "rarity": 4,
+    "element": "Glacio",
+    "weapon": "Sword",
+    "image": "/src/assets/images/full/SanhuaFull.png"
   }
 }

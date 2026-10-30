@@ -3,3 +3,78 @@
   padding: 10px;
   border-radius: 5px;
 }
+
+.filter-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 20px auto;
+  border-radius: 6px;
+}
+
+
+.filter-search-container, .filter-rarity-container,
+.filter-element-container, .filter-weapon-type-container {
+  display: flex;
+  flex-direction: column;
+}
+
+:is(
+  .filter-search-container,
+  .filter-rarity-container,
+  .filter-element-container,
+  .filter-weapon-type-container
+  ) > label {
+    font-size: 0.875rem;
+}
+
+.filter-search-container, .filter-element-container {
+  width: 35%;
+}
+
+.filter-rarity-container, .filter-weapon-type-container {
+  width: 15%;
+  margin-left: 10px;
+}
+
+.filter-search-container input {
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.filter-element-container {
+  display: flex;  
+}
+
+.filter-element-buttons-container {
+  display: flex;
+  margin: 10px;
+  gap: 30px;
+}
+
+.filter-element-buttons-container > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+}
+
+
+
+.filter-rarity-container > select, .filter-weapon-type-container > select {
+  padding: 10px;
+  border-radius: 6px;
+}
+
+
+
+.description-container {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bglight);
+  margin: 50px auto;
+  padding: 10px;
+  border-radius: 6px;
+}

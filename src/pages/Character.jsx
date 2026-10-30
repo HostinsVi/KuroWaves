@@ -1,6 +1,6 @@
 import Navbar from "../components/Navbar";
 
-
+// pagina individual de cada personagem
 
 const Character = () => {
   return (

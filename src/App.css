@@ -4,7 +4,7 @@
   margin-top: 50px;
   text-align: center;
   border-radius: 4px;
-  background-color: #2A2D3E;
+  background-color: var(--bglight);
   overflow: hidden;
 }
 
