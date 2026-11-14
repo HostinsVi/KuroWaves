@@ -43,6 +43,13 @@ body {
   margin: 16px auto;
 }
 
+.centered {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
 .highlight {
   color: var(--highlight);
 }

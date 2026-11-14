@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
 import {createBrowserRouter, RouterProvider, Link} from "react-router";
-import { Character, Characters, Tierlist, Echoes, Weapons, Items, Guide, Map, Codes, Builder } from "./pages/index.js";
+import { Character, Characters, Tierlist, Echoes, Weapons, Items, Guide, Map, Codes, Builder, Login, UserProfile, Register } from "./pages/index.js";
 
 
 const router = createBrowserRouter([
@@ -18,6 +18,9 @@ const router = createBrowserRouter([
   {path: "/codes",element: <Codes />},
   {path: "/builder",element: <Builder />},
   {path: "/characters/:id",element: <Character />},
+  {path: "/profile",element: <UserProfile />},
+  {path: "/login",element: <Login />},
+  {path: "/register",element: <Register />},
   {path: "*",element: <div>404 Not Found<Link to="/" 
     style={{color: "var(--highlight)"}}>Voltar a Home</Link></div>}
 ]);

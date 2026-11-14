@@ -6,7 +6,7 @@
     "weapon": "Pistols",
     "image": "/src/assets/images/full/CarlottaFull.png"
   },
-  "Iuno": {
+  "iuno": {
     "name": "Iuno",
     "rarity": 5,
     "element": "Aero",

@@ -1,5 +1,5 @@
 export { default as Characters } from "./Characters.jsx";
-export {default as Character } from "./Character.jsx";
+export { default as Character } from "./Character.jsx";
 export { default as Tierlist } from "./Tierlist.jsx";
 export { default as Echoes } from "./Echoes.jsx";
 export { default as Weapons } from "./Weapons.jsx";
@@ -8,3 +8,6 @@ export { default as Guide } from "./Guide.jsx";
 export { default as Map } from "./Map.jsx";
 export { default as Codes } from "./Codes.jsx";
 export { default as Builder } from "./Builder.jsx";
+export { default as UserProfile } from "./UserProfile.jsx";
+export { default as Login } from "./Login.jsx";
+export { default as Register } from "./Register.jsx";

@@ -14,6 +14,18 @@ const Navbar = () => {
         ))}
       </ul>
       <button className="navbar-language-selector">EN</button>
+      <Link to="/profile" className="navbar-profile-link">
+        <img src="/path/to/profile-icon.png" alt="Profile" />
+        Profile
+      </Link>
+      <Link to="/login" className="navbar-login-link">
+        <img src="/path/to/login-icon.png" alt="Login" />
+        Login
+      </Link>
+      <Link to="/register" className="navbar-register-link">
+        <img src="/path/to/register-icon.png" alt="Register" />
+        Register
+      </Link>
     </nav>
   )
 }

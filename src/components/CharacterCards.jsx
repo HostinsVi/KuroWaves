@@ -2,24 +2,24 @@ import "../styles/components/character-cards.css";
 import { Link } from "react-router";
 
 import clist from "/src/data/charactersList.json";
-// const jsonData = JSON.parse(characters);
-// console.log(jsonData);
-
-// TODO: Puxar os dados do arquivo JSON e mapear
-//  para criar os cards de personagens dinamicamente.
-//  ps: eu n sei usar json :)
 
 
-const keys = Object.keys(clist);
+
+// TODO: 
+
 
 
 const CharacterCards = () => {
   return (
     <div className="character-cards">
-    {Object.keys(clist).map((key, index) => {
+    {Object.keys(clist).map((characterId) => {
       return (
-        <Link to={`/characters/${key}`} key={index}>
-          <img src={clist[key].image} alt={clist[key].name} className="character-image" />             
+        <Link to={`/characters/${characterId}`} key={characterId}>
+          <img 
+            src={clist[characterId].image} 
+            alt={clist[characterId].name} 
+            className="character-image" 
+          />             
         </Link>
       );
     })}
