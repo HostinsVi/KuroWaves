@@ -5,6 +5,7 @@
 :root {
   --bg: #212332;
   --bglight: #2A2D3E;
+  --bglighter: #343951;
   --highlight: #FFD464;
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   

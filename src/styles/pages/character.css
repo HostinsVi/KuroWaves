@@ -1,0 +1,42 @@
+.section-character{
+  margin-top: 50px;
+}
+
+
+.character-info {
+  display: flex;
+  flex-direction: row;
+  gap: 30%;
+}
+
+.character-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  width: 425px;
+  height: 550px;
+  background: var(--bglighter);  
+  border-radius: 50% 50% 0 0 / 200px 200px 0 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.character-frame {
+  height: 200%;
+  width: auto;
+  transform: translateY(55%);
+}
+.character-image-container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  
+  background: 
+    linear-gradient(to top, #252736 0%, transparent 10%),
+    linear-gradient(to right, #252736 0%, transparent 10%),
+    linear-gradient(to left, #252736 0%, transparent 10%);
+}
+
+.character-details-container {
+  display: flex;
+}
