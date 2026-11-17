@@ -1,0 +1,33 @@
+/*  EU N LI NADA DESSE CODIGO AINDA, 
+    SO DEIXEI ASSIM PRA N FICAR GIGANTE NA TELA  */
+
+.favorites-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 0;
+}
+
+.favorite-character {
+  width: 110px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.favorite-character img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.favorite-character img:hover {
+  transform: scale(1.05);
+}
+
+.favorite-character h3 {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}

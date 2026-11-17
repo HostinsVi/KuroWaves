@@ -41,6 +41,7 @@ body {
   display: flex;
   flex-direction: column;
   width: 90%;
+   max-width: 1126px;
   margin: 16px auto;
 }
 
@@ -61,11 +62,6 @@ body {
   text-align: center;
 }
 
-a {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
 
 button, select, input {
   background-color: var(--bglight);

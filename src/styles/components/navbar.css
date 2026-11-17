@@ -1,20 +1,12 @@
 .nav-container {
   display: flex;
   margin: 0 auto;
-  padding: 8px auto;
   width: 100%;
-  justify-content:space-between;
+  justify-content: space-between;
   align-items: center;
   border-radius: 8px;
   background-color: var(--bglight);
   overflow: hidden;
-}
-
-
-
-li a {
-  color: white;
-  text-decoration: none;
 }
 
 .navbar-site-title {
@@ -25,13 +17,38 @@ li a {
   border-right: 2px solid black;
 }
 
-li a:hover {
+.nav-container li a {
+  color: white;
+  text-decoration: none;
+}
+
+
+.nav-container li a:hover {
   text-decoration: underline;
   color: var(--highlight);
 }
 
-ul {
+.nav-container ul {
   display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
   gap: 15px;
-  list-style-type: none;
+  list-style: none;
+}
+
+.navbar-language-selector {
+  padding: 8px 12px;
+  border: 1px solid grey;
+  border-radius: 6px;
+
+  background-color: var(--bg);
+  color: white;
+
+  font: inherit;
+  cursor: pointer;
+}
+
+.navbar-language-selector:hover {
+  border: 1px solid var(--highlight);
 }

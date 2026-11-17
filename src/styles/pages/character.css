@@ -39,4 +39,15 @@
 
 .character-details-container {
   display: flex;
+  flex-direction: column;
+}
+
+.character-details {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.character-details > h1 {
+  color: var(--highlight);
 }

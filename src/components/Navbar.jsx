@@ -13,18 +13,25 @@ const Navbar = () => {
           </li>
         ))}
       </ul>
-      <button className="navbar-language-selector">EN</button>
+      <select
+        className="navbar-language-selector"
+        defaultValue="en"
+        aria-label="Select language"
+      >
+        <option value="en">EN</option>
+        <option value="pt">PT</option>
+      </select>
       <Link to="/profile" className="navbar-profile-link">
         <img src="/path/to/profile-icon.png" alt="Profile" />
-        Profile
+
       </Link>
       <Link to="/login" className="navbar-login-link">
         <img src="/path/to/login-icon.png" alt="Login" />
-        Login
+
       </Link>
       <Link to="/register" className="navbar-register-link">
         <img src="/path/to/register-icon.png" alt="Register" />
-        Register
+
       </Link>
     </nav>
   )
