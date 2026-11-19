@@ -4,6 +4,7 @@ import './index.css'
 import App from './App.jsx'
 import {createBrowserRouter, RouterProvider, Link} from "react-router";
 import { Character, Characters, Tierlist, Echoes, Weapons, Items, Guide, Map, Codes, Builder, Login, UserProfile, Register } from "./pages/index.js";
+import { AuthProvider } from "./context/AuthContext";
 
 
 const router = createBrowserRouter([
@@ -28,6 +29,8 @@ const router = createBrowserRouter([
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <AuthProvider>
+      <RouterProvider router={router} />
+    </AuthProvider>
   </StrictMode>
 )

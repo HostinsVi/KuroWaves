@@ -30,7 +30,7 @@ const CharacterCards = () => {
 export default CharacterCards;
 
     // const CharacterCards = () => {
-//   let htmlSum = '';
+//   var htmlSum = '';
 //   for(let instance of keys) {
 //     htmlSum += `
 //       <Link to={`/character/${instance}`} key={instance}>

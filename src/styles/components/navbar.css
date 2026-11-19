@@ -52,3 +52,13 @@
 .navbar-language-selector:hover {
   border: 1px solid var(--highlight);
 }
+
+.navbar-profile-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  margin-right: 8px;
+}

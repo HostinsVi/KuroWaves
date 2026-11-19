@@ -8,6 +8,8 @@ import "../styles/pages/user-profile.css";
 const UserProfile = () => {
   const [user, setUser] = useState(null);
   const [favorites, setFavorites] = useState([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const [loadError, setLoadError] = useState(null);
   const navigate = useNavigate();
 
   const handleLogout = async () => {
@@ -22,44 +24,55 @@ const UserProfile = () => {
   };
 
 
-  useEffect(() => {
-    const getUser = async () => {
-      const { data, error } = await supabase.auth.getUser();
+ useEffect(() => {
+  const getUser = async () => {
+    const { data, error } = await supabase.auth.getUser();
 
-      if (error) {
-        console.error("Error fetching user:", error.message);
-        return;
-      }
+    if (error) {
+      console.error("Error fetching user:", error.message);
+      setLoadError("Unable to load user information.");
+      setIsLoading(false);
+      return;
+    }
 
-      setUser(data.user);
+    // No authenticated user: redirect to login.
+    if (!data.user) {
+      navigate("/login", { replace: true });
+      return;
+    }
 
-      const { data: favoriteData, error: favoriteError } = await supabase
-        .from("favorites")
-        .select("character_id")
-        .eq("user_id", data.user.id);
+    setUser(data.user);
 
-      if (favoriteError) {
-        console.error("Error fetching favorites:", favoriteError.message);
-        return;
-      }
+    const { data: favoriteData, error: favoriteError } = await supabase
+      .from("favorites")
+      .select("character_id")
+      .eq("user_id", data.user.id);
 
-      const userFavorites = favoriteData.map(
-        (favorite) => clist[favorite.character_id]
-      );
+    if (favoriteError) {
+      console.error("Error fetching favorites:", favoriteError.message);
+      setIsLoading(false);
+      return;
+    }
 
-      setFavorites(userFavorites);
-    };
+    const userFavorites = favoriteData.map(
+      (favorite) => clist[favorite.character_id]
+    );
 
-    getUser();
-  }, []);
+    setFavorites(userFavorites);
+    setIsLoading(false);
+  };
+
+  getUser();
+}, [navigate]);
 
   return (
     <div className="main-layout">
       <Navbar />
-
-      <h1>User Profile</h1>
-
-      {user ? (
+      {isLoading ? (
+       <p>Loading user...</p>
+      ) : loadError ? (
+       <p>{loadError}</p>
+      ) : user ? (
         <div>
           <p>Email: {user.email}</p>
           <p>User ID: {user.id}</p>
