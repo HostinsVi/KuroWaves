@@ -1,0 +1,267 @@
+{
+  "celestial-light": {
+    "id": 5,
+    "name": "Celestial Light",
+    "color": "#8B7D00",
+    "image": "/icons/sonatas/cl.webp",
+    "bonuses": {
+      "2pc": "Spectro DMG +10%",
+      "5pc": "Casting Intro Skill grants Spectro DMG +30% for 15s."
+    }
+  },
+  "chromatic-foam": {
+    "id": 28,
+    "name": "Chromatic Foam",
+    "color": "#B03A2E",
+    "image": "/icons/sonatas/cf.webp",
+    "bonuses": null
+  },
+  "crown-of-valor": {
+    "id": 20,
+    "name": "Crown of Valor",
+    "color": "#c89663",
+    "image": "/icons/sonatas/cov.webp",
+    "bonuses": null
+  },
+  "dream-of-the-lost": {
+    "id": 19,
+    "name": "Dream of the Lost",
+    "color": "#AD1457",
+    "image": "/icons/sonatas/dotl.webp",
+    "bonuses": null
+  },
+  "empyrean-anthem": {
+    "id": 13,
+    "name": "Empyrean Anthem",
+    "color": "#7d9dcc",
+    "image": "/icons/sonatas/ea.webp",
+    "bonuses": null
+  },
+  "eternal-radiance": {
+    "id": 11,
+    "name": "Eternal Radiance",
+    "color": "#8B7D00",
+    "image": "/icons/sonatas/er.webp",
+    "bonuses": null
+  },
+  "flamewings-shadow": {
+    "id": 22,
+    "name": "Flamewing's Shadow",
+    "color": "#B03A2E",
+    "image": "/icons/sonatas/fws.webp",
+    "bonuses": null
+  },
+  "flaming-clawprint": {
+    "id": 18,
+    "name": "Flaming Clawprint",
+    "color": "#B03A2E",
+    "image": "/icons/sonatas/fc.webp",
+    "bonuses": null
+  },
+  "freezing-frost": {
+    "id": 1,
+    "name": "Freezing Frost",
+    "color": "#1F618D",
+    "image": "/icons/sonatas/ff.webp",
+    "bonuses": {
+      "2pc": "Glacio DMG +10%",
+      "5pc": "Casting Basic Attack or Heavy Attack grants Glacio DMG +10% for 15s, stacking up to 3 times."
+    }
+  },
+  "frosty-resolve": {
+    "id": 10,
+    "name": "Frosty Resolve",
+    "color": "#7d9dcc",
+    "image": "/icons/sonatas/fr.webp",
+    "bonuses": null
+  },
+  "gusts-of-welkin": {
+    "id": 16,
+    "name": "Gusts of Welkin",
+    "color": "#0E8C7A",
+    "image": "/icons/sonatas/gow.webp",
+    "bonuses": null
+  },
+  "halo-of-starry-radiance": {
+    "id": 25,
+    "name": "Halo of Starry Radiance",
+    "color": "#517511",
+    "image": "/icons/sonatas/hosr.webp",
+    "bonuses": null
+  },
+  "havoc-eclipse": {
+    "id": 6,
+    "name": "Havoc Eclipse",
+    "color": "#AD1457",
+    "image": "/icons/sonatas/he.webp",
+    "bonuses": {
+      "2pc": "Havoc DMG +10%",
+      "5pc": "Casting Basic Attack or Heavy Attack grants Havoc DMG +7.5% for 15s, stacking up to 4 times."
+    }
+  },
+  "heart-of-evil's-purge": {
+    "id": 34,
+    "name": "Heart of Evil's Purge",
+    "color": "#0E8C7A",
+    "image": "/icons/sonatas/hoep.webp",
+    "bonuses": null
+  },
+  "lamp-of-nether-road": {
+    "id": 35,
+    "name": "Lamp of Nether Road",
+    "color": "#B03A2E",
+    "image": "/icons/sonatas/lonr.webp",
+    "bonuses": null
+  },
+  "law-of-harmony": {
+    "id": 21,
+    "name": "Law of Harmony",
+    "color": "#7d9dcc",
+    "image": "/icons/sonatas/loh.webp",
+    "bonuses": null
+  },
+  "lingering-tunes": {
+    "id": 9,
+    "name": "Lingering Tunes",
+    "color": "#6f1513",
+    "image": "/icons/sonatas/lt.webp",
+    "bonuses": {
+      "2pc": "ATK +10%",
+      "5pc": "While on the field, ATK +5% every 1.5s, stacking up to 4 times. Outro Skill DMG +60%."
+    }
+  },
+  "midnight-veil": {
+    "id": 12,
+    "name": "Midnight Veil",
+    "color": "#AD1457",
+    "image": "/icons/sonatas/mv.webp",
+    "bonuses": null
+  },
+  "molten-rift": {
+    "id": 2,
+    "name": "Molten Rift",
+    "color": "#B03A2E",
+    "image": "/icons/sonatas/mr.webp",
+    "bonuses": {
+      "2pc": "Fusion DMG +10%",
+      "5pc": "Casting Resonance Skill grants Fusion DMG +30% for 15s."
+    }
+  },
+  "moonlit-clouds": {
+    "id": 8,
+    "name": "Moonlit Clouds",
+    "color": "#686868",
+    "image": "/icons/sonatas/mc.webp",
+    "bonuses": {
+      "2pc": "Energy Regen +10%",
+      "5pc": "Casting Outro Skill grants the incoming Resonator ATK +22.5% for 15s."
+    }
+  },
+  "pact-of-neonlight-leap": {
+    "id": 24,
+    "name": "Pact of Neonlight Leap",
+    "color": "#8B7D00",
+    "image": "/icons/sonatas/ponl.webp",
+    "bonuses": null
+  },
+  "reel-of-spliced-memories": {
+    "id": 31,
+    "name": "Reel of Spliced Memories",
+    "color": "#7d9dcc",
+    "image": "/icons/sonatas/rosm.webp",
+    "bonuses": null
+  },
+  "rejuvenating-glow": {
+    "id": 7,
+    "name": "Rejuvenating Glow",
+    "color": "#517511",
+    "image": "/icons/sonatas/rg.webp",
+    "bonuses": {
+      "2pc": "Healing Bonus +10%",
+      "5pc": "Healing teammates grants all team members ATK +15% for 30s."
+    }
+  },
+  "rite-of-gilded-revelation": {
+    "id": 26,
+    "name": "Rite of Gilded Revelation",
+    "color": "#8B7D00",
+    "image": "/icons/sonatas/rogr.webp",
+    "bonuses": null
+  },
+  "shadow-of-shattered-dreams": {
+    "id": 32,
+    "name": "Shadow of Shattered Dreams",
+    "color": "#6f1513",
+    "image": "/icons/sonatas/sosd.webp",
+    "bonuses": null
+  },
+  "sierra-gale": {
+    "id": 4,
+    "name": "Sierra Gale",
+    "color": "#0E8C7A",
+    "image": "/icons/sonatas/sg.webp",
+    "bonuses": {
+      "2pc": "Aero DMG +10%",
+      "5pc": "Casting Intro Skill grants Aero DMG +30% for 15s."
+    }
+  },
+  "song-of-feather-trace": {
+    "id": 33,
+    "name": "Song of Feather Trace",
+    "color": "#686868",
+    "image": "/icons/sonatas/soft.webp",
+    "bonuses": null
+  },
+  "sound-of-true-name": {
+    "id": 29,
+    "name": "Sound of True Name",
+    "color": "#0E8C7A",
+    "image": "/icons/sonatas/sotn.webp",
+    "bonuses": null
+  },
+  "thread-of-severed-fate": {
+    "id": 23,
+    "name": "Thread of Severed Fate",
+    "color": "#AD1457",
+    "image": "/icons/sonatas/tosf.webp",
+    "bonuses": null
+  },
+  "tidebreaking-courage": {
+    "id": 14,
+    "name": "Tidebreaking Courage",
+    "color": "#686868",
+    "image": "/icons/sonatas/tc.webp",
+    "bonuses": null
+  },
+  "trailblazing-star": {
+    "id": 27,
+    "name": "Trailblazing Star",
+    "color": "#B03A2E",
+    "image": "/icons/sonatas/tbs.webp",
+    "bonuses": null
+  },
+  "void-thunder": {
+    "id": 3,
+    "name": "Void Thunder",
+    "color": "#6C3483",
+    "image": "/icons/sonatas/vt.webp",
+    "bonuses": {
+      "2pc": "Electro DMG +10%",
+      "5pc": "Casting Heavy Attack or Resonance Skill grants Electro DMG +15% for 15s, stacking up to 2 times."
+    }
+  },
+  "windward-pilgrimage": {
+    "id": 17,
+    "name": "Windward Pilgrimage",
+    "color": "#0E8C7A",
+    "image": "/icons/sonatas/wp.webp",
+    "bonuses": null
+  },
+  "wishes-of-quiet-snowfall": {
+    "id": 30,
+    "name": "Wishes of Quiet Snowfall",
+    "color": "#1F618D",
+    "image": "/icons/sonatas/woqs.webp",
+    "bonuses": null
+  }
+}

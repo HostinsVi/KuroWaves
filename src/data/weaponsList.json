@@ -1,0 +1,912 @@
+{
+  "abyss-surges": {
+    "id": 21040015,
+    "name": "Abyss Surges",
+    "type": "Gauntlets",
+    "rarity": 5,
+    "image": "/weapons/gauntlet/abyss-surges.webp",
+    "baseATK": 587.5,
+    "subStat": "ATK",
+    "subStatValue": 36.45
+  },
+  "aether-strike": {
+    "id": 21040104,
+    "name": "Aether Strike",
+    "type": "Gauntlets",
+    "rarity": 4,
+    "image": "/weapons/gauntlet/aether-strike.webp",
+    "baseATK": 412.5,
+    "subStat": "Crit DMG",
+    "subStatValue": 40.5
+  },
+  "ages-of-harvest": {
+    "id": 21010026,
+    "name": "Ages of Harvest",
+    "type": "Broadblade",
+    "rarity": 5,
+    "image": "/weapons/broadblade/ages-of-harvest.webp",
+    "baseATK": 588,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "amity-accord": {
+    "id": 21040044,
+    "name": "Amity Accord",
+    "type": "Gauntlets",
+    "rarity": 4,
+    "image": "/weapons/gauntlet/amity-accord.webp",
+    "baseATK": 337.5,
+    "subStat": "DEF",
+    "subStatValue": 61.56
+  },
+  "augment": {
+    "id": 21050074,
+    "name": "Augment",
+    "type": "Rectifier",
+    "rarity": 4,
+    "image": "/weapons/rectifier/augment.webp",
+    "baseATK": 412.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 20.25
+  },
+  "aureate-zenith": {
+    "id": 21010104,
+    "name": "Aureate Zenith",
+    "type": "Broadblade",
+    "rarity": 4,
+    "image": "/weapons/broadblade/aureate-zenith.webp",
+    "baseATK": 412.5,
+    "subStat": "Crit DMG",
+    "subStatValue": 40.5
+  },
+  "autumntrace": {
+    "id": 21010074,
+    "name": "Autumntrace",
+    "type": "Broadblade",
+    "rarity": 4,
+    "image": "/weapons/broadblade/autumntrace.webp",
+    "baseATK": 412.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 20.25
+  },
+  "azure-oath": {
+    "id": 21020096,
+    "name": "Azure Oath",
+    "type": "Sword",
+    "rarity": 5,
+    "image": "/weapons/sword/azure-oath.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "blazing-brilliance": {
+    "id": 21020016,
+    "name": "Blazing Brilliance",
+    "type": "Sword",
+    "rarity": 5,
+    "image": "/weapons/sword/blazing-brilliance.webp",
+    "baseATK": 588,
+    "subStat": "Crit DMG",
+    "subStatValue": 48.6
+  },
+  "blazing-justice": {
+    "id": 21040036,
+    "name": "Blazing Justice",
+    "type": "Gauntlets",
+    "rarity": 5,
+    "image": "/weapons/gauntlet/blazing-justice.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit DMG",
+    "subStatValue": 48.6
+  },
+  "bloodpacts-pledge": {
+    "id": 21020046,
+    "name": "Bloodpact's Pledge",
+    "type": "Sword",
+    "rarity": 5,
+    "image": "/weapons/sword/bloodpacts-pledge.webp",
+    "baseATK": 588,
+    "subStat": "Energy Regen",
+    "subStatValue": 38.9
+  },
+  "boson-astrolabe": {
+    "id": 21050045,
+    "name": "Boson Astrolabe",
+    "type": "Rectifier",
+    "rarity": 5,
+    "image": "/weapons/rectifier/boson-astrolabe.webp",
+    "baseATK": 525,
+    "subStat": "Energy Regen",
+    "subStatValue": 38.8
+  },
+  "broadblade-41": {
+    "id": 21010034,
+    "name": "Broadblade#41",
+    "type": "Broadblade",
+    "rarity": 4,
+    "image": "/weapons/broadblade/broadblade-41.webp",
+    "baseATK": 412.5,
+    "subStat": "Energy Regen",
+    "subStatValue": 32.4
+  },
+  "cadenza": {
+    "id": 21030024,
+    "name": "Cadenza",
+    "type": "Pistols",
+    "rarity": 4,
+    "image": "/weapons/pistol/cadenza.webp",
+    "baseATK": 337.5,
+    "subStat": "Energy Regen",
+    "subStatValue": 51.84
+  },
+  "call-of-the-abyss": {
+    "id": 21050017,
+    "name": "Call of the Abyss",
+    "type": "Rectifier",
+    "rarity": 4,
+    "image": "/weapons/rectifier/call-of-the-abyss.webp",
+    "baseATK": 337.5,
+    "subStat": "Energy Regen",
+    "subStatValue": 51.84
+  },
+  "celestial-spiral": {
+    "id": 21040084,
+    "name": "Celestial Spiral",
+    "type": "Gauntlets",
+    "rarity": 4,
+    "image": "/weapons/gauntlet/celestial-spiral.webp",
+    "baseATK": 462.5,
+    "subStat": "ATK",
+    "subStatValue": 18.23
+  },
+  "comet-flare": {
+    "id": 21050064,
+    "name": "Comet Flare",
+    "type": "Rectifier",
+    "rarity": 4,
+    "image": "/weapons/rectifier/comet-flare.webp",
+    "baseATK": 412.5,
+    "subStat": "HP",
+    "subStatValue": 30.38
+  },
+  "commando-of-conviction": {
+    "id": 21020044,
+    "name": "Commando of Conviction",
+    "type": "Sword",
+    "rarity": 4,
+    "image": "/weapons/sword/commando-of-conviction.webp",
+    "baseATK": 413,
+    "subStat": "ATK",
+    "subStatValue": 30.4
+  },
+  "cosmic-ripples": {
+    "id": 21050015,
+    "name": "Cosmic Ripples",
+    "type": "Rectifier",
+    "rarity": 5,
+    "image": "/weapons/rectifier/cosmic-ripples.webp",
+    "baseATK": 500,
+    "subStat": "ATK",
+    "subStatValue": 54
+  },
+  "dauntless-evernight": {
+    "id": 21010044,
+    "name": "Dauntless Evernight",
+    "type": "Broadblade",
+    "rarity": 4,
+    "image": "/weapons/broadblade/dauntless-evernight.webp",
+    "baseATK": 337.5,
+    "subStat": "DEF",
+    "subStatValue": 61.56
+  },
+  "daybreakers-spine": {
+    "id": 21040056,
+    "name": "Daybreaker's Spine",
+    "type": "Gauntlets",
+    "rarity": 5,
+    "image": "/weapons/gauntlet/daybreakers-spine.webp",
+    "baseATK": 588,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "defiers-thorn": {
+    "id": 21020056,
+    "name": "Defier's Thorn",
+    "type": "Sword",
+    "rarity": 5,
+    "image": "/weapons/sword/defiers-thorn.webp",
+    "baseATK": 413,
+    "subStat": "HP",
+    "subStatValue": 72.2
+  },
+  "discord": {
+    "id": 21010024,
+    "name": "Discord",
+    "type": "Broadblade",
+    "rarity": 4,
+    "image": "/weapons/broadblade/discord.webp",
+    "baseATK": 337.5,
+    "subStat": "Energy Regen",
+    "subStatValue": 51.84
+  },
+  "emerald-sentence": {
+    "id": 21020066,
+    "name": "Emerald Sentence",
+    "type": "Sword",
+    "rarity": 5,
+    "image": "/weapons/sword/emerald-sentence.webp",
+    "baseATK": 588,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "emerald-of-genesis": {
+    "id": 21020015,
+    "name": "Emerald of Genesis",
+    "type": "Sword",
+    "rarity": 5,
+    "image": "/weapons/sword/emerald-of-genesis.webp",
+    "baseATK": 588,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "endless-collapse": {
+    "id": 21020084,
+    "name": "Endless Collapse",
+    "type": "Sword",
+    "rarity": 4,
+    "image": "/weapons/sword/endless-collapse.webp",
+    "baseATK": 463,
+    "subStat": "ATK",
+    "subStatValue": 18.2
+  },
+  "everbright-polestar": {
+    "id": 21020076,
+    "name": "Everbright Polestar",
+    "type": "Sword",
+    "rarity": 5,
+    "image": "/weapons/sword/everbright-polestar.webp",
+    "baseATK": 588,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "fables-of-wisdom": {
+    "id": 21020094,
+    "name": "Fables of Wisdom",
+    "type": "Sword",
+    "rarity": 4,
+    "image": "/weapons/sword/fables-of-wisdom.webp",
+    "baseATK": 463,
+    "subStat": "ATK",
+    "subStatValue": 18.2
+  },
+  "feather-edge": {
+    "id": 21020104,
+    "name": "Feather Edge",
+    "type": "Sword",
+    "rarity": 4,
+    "image": "/weapons/sword/feather-edge.webp",
+    "baseATK": 413,
+    "subStat": "Crit Rate",
+    "subStatValue": 20.3
+  },
+  "firstlights-herald": {
+    "id": 21050096,
+    "name": "Firstlight's Herald",
+    "type": "Rectifier",
+    "rarity": 5,
+    "image": "/weapons/rectifier/firstlights-herald.webp",
+    "baseATK": 412.5,
+    "subStat": "Energy Regen",
+    "subStatValue": 77.04
+  },
+  "forged-dwarf-star": {
+    "id": 21050076,
+    "name": "Forged Dwarf Star",
+    "type": "Rectifier",
+    "rarity": 5,
+    "image": "/weapons/rectifier/forged-dwarf-star.webp",
+    "baseATK": 500,
+    "subStat": "Crit Rate",
+    "subStatValue": 36
+  },
+  "freeze-frame": {
+    "id": 21050086,
+    "name": "Freeze Frame",
+    "type": "Rectifier",
+    "rarity": 5,
+    "image": "/weapons/rectifier/freeze-frame.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "frostburn": {
+    "id": 21020086,
+    "name": "Frostburn",
+    "type": "Sword",
+    "rarity": 5,
+    "image": "/weapons/sword/frostburn.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "fusion-accretion": {
+    "id": 21050084,
+    "name": "Fusion Accretion",
+    "type": "Rectifier",
+    "rarity": 4,
+    "image": "/weapons/rectifier/fusion-accretion.webp",
+    "baseATK": 462.5,
+    "subStat": "ATK",
+    "subStatValue": 18.23
+  },
+  "gauntlet-21d": {
+    "id": 21040034,
+    "name": "Gauntlets#21D",
+    "type": "Gauntlets",
+    "rarity": 4,
+    "image": "/weapons/gauntlet/gauntlet-21d.webp",
+    "baseATK": 387.5,
+    "subStat": "Energy Regen",
+    "subStatValue": 38.88
+  },
+  "glint-of-clouds": {
+    "id": 21020106,
+    "name": "Glint of Clouds",
+    "type": "Sword",
+    "rarity": 5,
+    "image": "/weapons/sword/glint-of-clouds.webp",
+    "baseATK": 500,
+    "subStat": "Crit Rate",
+    "subStatValue": 36
+  },
+  "helios-cleaver": {
+    "id": 21010064,
+    "name": "Helios Cleaver",
+    "type": "Broadblade",
+    "rarity": 4,
+    "image": "/weapons/broadblade/helios-cleaver.webp",
+    "baseATK": 412.5,
+    "subStat": "ATK",
+    "subStatValue": 30.38
+  },
+  "hollow-mirage": {
+    "id": 21040064,
+    "name": "Hollow Mirage",
+    "type": "Gauntlets",
+    "rarity": 4,
+    "image": "/weapons/gauntlet/hollow-mirage.webp",
+    "baseATK": 412.5,
+    "subStat": "ATK",
+    "subStatValue": 30.38
+  },
+  "jinzhou-keeper": {
+    "id": 21050044,
+    "name": "Jinzhou Keeper",
+    "type": "Rectifier",
+    "rarity": 4,
+    "image": "/weapons/rectifier/jinzhou-keeper.webp",
+    "baseATK": 387.5,
+    "subStat": "ATK",
+    "subStatValue": 36.45
+  },
+  "kumokiri": {
+    "id": 21010056,
+    "name": "Kumokiri",
+    "type": "Broadblade",
+    "rarity": 5,
+    "image": "/weapons/broadblade/kumokiri.webp",
+    "baseATK": 500,
+    "subStat": "Crit Rate",
+    "subStatValue": 36
+  },
+  "laser-shearer": {
+    "id": 21020045,
+    "name": "Laser Shearer",
+    "type": "Sword",
+    "rarity": 5,
+    "image": "/weapons/sword/laser-shearer.webp",
+    "baseATK": 588,
+    "subStat": "Energy Regen",
+    "subStatValue": 38.9
+  },
+  "legend-of-drunken-hero": {
+    "id": 21040094,
+    "name": "Legend of Drunken Hero",
+    "type": "Gauntlets",
+    "rarity": 4,
+    "image": "/weapons/gauntlet/legend-of-drunken-hero.webp",
+    "baseATK": 462.5,
+    "subStat": "ATK",
+    "subStatValue": 18.23
+  },
+  "lethean-elegy": {
+    "id": 21050066,
+    "name": "Lethean Elegy",
+    "type": "Rectifier",
+    "rarity": 5,
+    "image": "/weapons/rectifier/lethean-elegy.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "lumingloss": {
+    "id": 21020074,
+    "name": "Lumingloss",
+    "type": "Sword",
+    "rarity": 4,
+    "image": "/weapons/sword/lumingloss.webp",
+    "baseATK": 388,
+    "subStat": "ATK",
+    "subStatValue": 36.5
+  },
+  "luminous-hymn": {
+    "id": 21050046,
+    "name": "Luminous Hymn",
+    "type": "Rectifier",
+    "rarity": 5,
+    "image": "/weapons/rectifier/luminous-hymn.webp",
+    "baseATK": 500,
+    "subStat": "Crit Rate",
+    "subStatValue": 36
+  },
+  "lunar-cutter": {
+    "id": 21020064,
+    "name": "Lunar Cutter",
+    "type": "Sword",
+    "rarity": 4,
+    "image": "/weapons/sword/lunar-cutter.webp",
+    "baseATK": 412.5,
+    "subStat": "ATK",
+    "subStatValue": 30.38
+  },
+  "lustrous-razor": {
+    "id": 21010015,
+    "name": "Lustrous Razor",
+    "type": "Broadblade",
+    "rarity": 5,
+    "image": "/weapons/broadblade/lustrous-razor.webp",
+    "baseATK": 588,
+    "subStat": "ATK",
+    "subStatValue": 36.5
+  },
+  "lux-&-umbra": {
+    "id": 21030036,
+    "name": "Lux & Umbra",
+    "type": "Pistols",
+    "rarity": 5,
+    "image": "/weapons/pistol/lux-&-umbra.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit DMG",
+    "subStatValue": 48.6
+  },
+  "marcato": {
+    "id": 21040024,
+    "name": "Marcato",
+    "type": "Gauntlets",
+    "rarity": 4,
+    "image": "/weapons/gauntlet/marcato.webp",
+    "baseATK": 337.5,
+    "subStat": "Energy Regen",
+    "subStatValue": 51.84
+  },
+  "meditations-on-mercy": {
+    "id": 21010094,
+    "name": "Meditations on Mercy",
+    "type": "Broadblade",
+    "rarity": 4,
+    "image": "/weapons/broadblade/meditations-on-mercy.webp",
+    "baseATK": 462.5,
+    "subStat": "ATK",
+    "subStatValue": 18.23
+  },
+  "moongazers-sigil": {
+    "id": 21040046,
+    "name": "Moongazer's Sigil",
+    "type": "Gauntlets",
+    "rarity": 5,
+    "image": "/weapons/gauntlet/moongazers-sigil.webp",
+    "baseATK": 500,
+    "subStat": "Crit Rate",
+    "subStatValue": 36
+  },
+  "novaburst": {
+    "id": 21030064,
+    "name": "Novaburst",
+    "type": "Pistols",
+    "rarity": 4,
+    "image": "/weapons/pistol/novaburst.webp",
+    "baseATK": 412.5,
+    "subStat": "ATK",
+    "subStatValue": 30.38
+  },
+  "oceans-gift": {
+    "id": 21050027,
+    "name": "Ocean's Gift",
+    "type": "Rectifier",
+    "rarity": 4,
+    "image": "/weapons/rectifier/oceans-gift.webp",
+    "baseATK": 462.5,
+    "subStat": "ATK",
+    "subStatValue": 18.23
+  },
+  "overture": {
+    "id": 21020024,
+    "name": "Overture",
+    "type": "Sword",
+    "rarity": 4,
+    "image": "/weapons/sword/overture.webp",
+    "baseATK": 338,
+    "subStat": "Energy Regen",
+    "subStatValue": 51.8
+  },
+  "phasic-homogenizer": {
+    "id": 21030045,
+    "name": "Phasic Homogenizer",
+    "type": "Pistols",
+    "rarity": 5,
+    "image": "/weapons/pistol/phasic-homogenizer.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit DMG",
+    "subStatValue": 48.6
+  },
+  "pistols-26": {
+    "id": 21030034,
+    "name": "Pistols#26",
+    "type": "Pistols",
+    "rarity": 4,
+    "image": "/weapons/pistol/pistols-26.webp",
+    "baseATK": 387.5,
+    "subStat": "ATK",
+    "subStatValue": 36.45
+  },
+  "pulsation-bracer": {
+    "id": 21040045,
+    "name": "Pulsation Bracer",
+    "type": "Gauntlets",
+    "rarity": 5,
+    "image": "/weapons/gauntlet/pulsation-bracer.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "radiance-cleaver": {
+    "id": 21010045,
+    "name": "Radiance Cleaver",
+    "type": "Broadblade",
+    "rarity": 5,
+    "image": "/weapons/broadblade/radiance-cleaver.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit DMG",
+    "subStatValue": 48.6
+  },
+  "radiant-dawn": {
+    "id": 21050104,
+    "name": "Radiant Dawn",
+    "type": "Rectifier",
+    "rarity": 4,
+    "image": "/weapons/rectifier/radiant-dawn.webp",
+    "baseATK": 412.5,
+    "subStat": "Crit DMG",
+    "subStatValue": 40.5
+  },
+  "rectifier-25": {
+    "id": 21050034,
+    "name": "Rectifier#25",
+    "type": "Rectifier",
+    "rarity": 4,
+    "image": "/weapons/rectifier/rectifier-25.webp",
+    "baseATK": 337.5,
+    "subStat": "Energy Regen",
+    "subStatValue": 51.84
+  },
+  "red-spring": {
+    "id": 21020026,
+    "name": "Red Spring",
+    "type": "Sword",
+    "rarity": 5,
+    "image": "/weapons/sword/red-spring.webp",
+    "baseATK": 588,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "relativistic-jet": {
+    "id": 21030084,
+    "name": "Relativistic Jet",
+    "type": "Pistols",
+    "rarity": 4,
+    "image": "/weapons/pistol/relativistic-jet.webp",
+    "baseATK": 462.5,
+    "subStat": "ATK",
+    "subStatValue": 18.23
+  },
+  "rime-draped-sprouts": {
+    "id": 21050026,
+    "name": "Rime-Draped Sprouts",
+    "type": "Rectifier",
+    "rarity": 5,
+    "image": "/weapons/rectifier/rime-draped-sprouts.webp",
+    "baseATK": 500,
+    "subStat": "Crit DMG",
+    "subStatValue": 72
+  },
+  "romance-in-farewell": {
+    "id": 21030094,
+    "name": "Romance in Farewell",
+    "type": "Pistols",
+    "rarity": 4,
+    "image": "/weapons/pistol/romance-in-farewell.webp",
+    "baseATK": 462.5,
+    "subStat": "ATK",
+    "subStatValue": 18.23
+  },
+  "skull-thrasher": {
+    "id": 21030066,
+    "name": "Skull Thrasher",
+    "type": "Pistols",
+    "rarity": 5,
+    "image": "/weapons/pistol/skull-thrasher.webp",
+    "baseATK": 500,
+    "subStat": "Crit DMG",
+    "subStatValue": 72
+  },
+  "solar-flame": {
+    "id": 21030104,
+    "name": "Solar Flame",
+    "type": "Pistols",
+    "rarity": 4,
+    "image": "/weapons/pistol/solar-flame.webp",
+    "baseATK": 412.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 20.25
+  },
+  "solsworn-ciphers": {
+    "id": 21040066,
+    "name": "Solsworn Ciphers",
+    "type": "Gauntlets",
+    "rarity": 5,
+    "image": "/weapons/gauntlet/solsworn-ciphers.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit DMG",
+    "subStatValue": 48.6
+  },
+  "somnoire-anchor": {
+    "id": 21020017,
+    "name": "Somnoire Anchor",
+    "type": "Sword",
+    "rarity": 4,
+    "image": "/weapons/sword/somnoire-anchor.webp",
+    "baseATK": 463,
+    "subStat": "ATK",
+    "subStatValue": 18.2
+  },
+  "spectral-trigger": {
+    "id": 21030056,
+    "name": "Spectral Trigger",
+    "type": "Pistols",
+    "rarity": 5,
+    "image": "/weapons/pistol/spectral-trigger.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit DMG",
+    "subStatValue": 48.6
+  },
+  "spectrum-blaster": {
+    "id": 21030046,
+    "name": "Spectrum Blaster",
+    "type": "Pistols",
+    "rarity": 5,
+    "image": "/weapons/pistol/spectrum-blaster.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "starfield-calibrator": {
+    "id": 21010066,
+    "name": "Starfield Calibrator",
+    "type": "Broadblade",
+    "rarity": 5,
+    "image": "/weapons/broadblade/starfield-calibrator.webp",
+    "baseATK": 412.5,
+    "subStat": "Energy Regen",
+    "subStatValue": 77.04
+  },
+  "static-mist": {
+    "id": 21030015,
+    "name": "Static Mist",
+    "type": "Pistols",
+    "rarity": 5,
+    "image": "/weapons/pistol/static-mist.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "stellar-symphony": {
+    "id": 21050036,
+    "name": "Stellar Symphony",
+    "type": "Rectifier",
+    "rarity": 5,
+    "image": "/weapons/rectifier/stellar-symphony.webp",
+    "baseATK": 412.5,
+    "subStat": "Energy Regen",
+    "subStatValue": 77
+  },
+  "stonard": {
+    "id": 21040074,
+    "name": "Stonard",
+    "type": "Gauntlets",
+    "rarity": 4,
+    "image": "/weapons/gauntlet/stonard.webp",
+    "baseATK": 412.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 20.25
+  },
+  "stringmaster": {
+    "id": 21050016,
+    "name": "Stringmaster",
+    "type": "Rectifier",
+    "rarity": 5,
+    "image": "/weapons/rectifier/stringmaster.webp",
+    "baseATK": 500,
+    "subStat": "Crit Rate",
+    "subStatValue": 36
+  },
+  "sword-18": {
+    "id": 21020034,
+    "name": "Sword#18",
+    "type": "Sword",
+    "rarity": 4,
+    "image": "/weapons/sword/sword-18.webp",
+    "baseATK": 388,
+    "subStat": "ATK",
+    "subStatValue": 36.5
+  },
+  "the-last-dance": {
+    "id": 21030016,
+    "name": "The Last Dance",
+    "type": "Pistols",
+    "rarity": 5,
+    "image": "/weapons/pistol/the-last-dance.webp",
+    "baseATK": 500,
+    "subStat": "Crit DMG",
+    "subStatValue": 72
+  },
+  "thousandfold-deliverance": {
+    "id": 21010076,
+    "name": "Thousandfold Deliverance",
+    "type": "Broadblade",
+    "rarity": 5,
+    "image": "/weapons/broadblade/thousandfold-deliverance.webp",
+    "baseATK": 412.5,
+    "subStat": "HP",
+    "subStatValue": 72.23
+  },
+  "thunderbolt": {
+    "id": 21030074,
+    "name": "Thunderbolt",
+    "type": "Pistols",
+    "rarity": 4,
+    "image": "/weapons/pistol/thunderbolt.webp",
+    "baseATK": 387.5,
+    "subStat": "ATK",
+    "subStatValue": 36.45
+  },
+  "thunderflare-dominion": {
+    "id": 21010046,
+    "name": "Thunderflare Dominion",
+    "type": "Broadblade",
+    "rarity": 5,
+    "image": "/weapons/broadblade/thunderflare-dominion.webp",
+    "baseATK": 675,
+    "subStat": "Crit Rate",
+    "subStatValue": 12.2
+  },
+  "tragicomedy": {
+    "id": 21040026,
+    "name": "Tragicomedy",
+    "type": "Gauntlets",
+    "rarity": 5,
+    "image": "/weapons/gauntlet/tragicomedy.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "undying-flame": {
+    "id": 21030044,
+    "name": "Undying Flame",
+    "type": "Pistols",
+    "rarity": 4,
+    "image": "/weapons/pistol/undying-flame.webp",
+    "baseATK": 412.5,
+    "subStat": "ATK",
+    "subStatValue": 30.38
+  },
+  "unflickering-valor": {
+    "id": 21020036,
+    "name": "Unflickering Valor",
+    "type": "Sword",
+    "rarity": 5,
+    "image": "/weapons/sword/unflickering-valor.webp",
+    "baseATK": 413,
+    "subStat": "Energy Regen",
+    "subStatValue": 77
+  },
+  "variation": {
+    "id": 21050024,
+    "name": "Variation",
+    "type": "Rectifier",
+    "rarity": 4,
+    "image": "/weapons/rectifier/variation.webp",
+    "baseATK": 337.5,
+    "subStat": "Energy Regen",
+    "subStatValue": 51.84
+  },
+  "verdant-summit": {
+    "id": 21010016,
+    "name": "Verdant Summit",
+    "type": "Broadblade",
+    "rarity": 5,
+    "image": "/weapons/broadblade/verdant-summit.webp",
+    "baseATK": 588,
+    "subStat": "Crit DMG",
+    "subStatValue": 48.6
+  },
+  "veritys-handle": {
+    "id": 21040016,
+    "name": "Verity's Handle",
+    "type": "Gauntlets",
+    "rarity": 5,
+    "image": "/weapons/gauntlet/veritys-handle.webp",
+    "baseATK": 587.5,
+    "subStat": "Crit Rate",
+    "subStatValue": 24.3
+  },
+  "waltz-in-masquerade": {
+    "id": 21050094,
+    "name": "Waltz in Masquerade",
+    "type": "Rectifier",
+    "rarity": 4,
+    "image": "/weapons/rectifier/waltz-in-masquerade.webp",
+    "baseATK": 462.5,
+    "subStat": "ATK",
+    "subStatValue": 18.23
+  },
+  "waning-redshift": {
+    "id": 21010084,
+    "name": "Waning Redshift",
+    "type": "Broadblade",
+    "rarity": 4,
+    "image": "/weapons/broadblade/waning-redshift.webp",
+    "baseATK": 462.5,
+    "subStat": "ATK",
+    "subStatValue": 18.23
+  },
+  "whispers-of-sirens": {
+    "id": 21050056,
+    "name": "Whispers of Sirens",
+    "type": "Rectifier",
+    "rarity": 5,
+    "image": "/weapons/rectifier/whispers-of-sirens.webp",
+    "baseATK": 500,
+    "subStat": "Crit DMG",
+    "subStatValue": 72
+  },
+  "wildfire-mark": {
+    "id": 21010036,
+    "name": "Wildfire Mark",
+    "type": "Broadblade",
+    "rarity": 5,
+    "image": "/weapons/broadblade/wildfire-mark.webp",
+    "baseATK": 588,
+    "subStat": "Crit DMG",
+    "subStatValue": 48.6
+  },
+  "woodland-aria": {
+    "id": 21030026,
+    "name": "Woodland Aria",
+    "type": "Pistols",
+    "rarity": 5,
+    "image": "/weapons/pistol/woodland-aria.webp",
+    "baseATK": 500,
+    "subStat": "Crit Rate",
+    "subStatValue": 36
+  }
+}

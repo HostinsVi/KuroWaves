@@ -1,0 +1,474 @@
+{
+  "bell-borne-geochelone": {
+    "id": 390080005,
+    "name": "Bell-Borne Geochelone",
+    "cost": 4,
+    "sonatas": [
+      "moonlit-clouds",
+      "rejuvenating-glow"
+    ],
+    "image": "/echoes/bell-borne-geochelone.webp"
+  },
+  "crownless": {
+    "id": 6000042,
+    "name": "Crownless",
+    "cost": 4,
+    "sonatas": [
+      "havoc-eclipse"
+    ],
+    "image": "/echoes/crownless.webp"
+  },
+  "dragon-of-dirge": {
+    "id": 6000084,
+    "name": "Dragon of Dirge",
+    "cost": 4,
+    "sonatas": [
+      "tidebreaking-courage"
+    ],
+    "image": "/echoes/dragon-of-dirge.webp"
+  },
+  "dreamless": {
+    "id": 6020063,
+    "name": "Dreamless",
+    "cost": 4,
+    "sonatas": [
+      "tidebreaking-courage"
+    ],
+    "image": "/echoes/dreamless.webp"
+  },
+  "effigy": {
+    "id": 6000221,
+    "name": "Effigy",
+    "cost": 4,
+    "sonatas": [
+      "heart-of-evil's-purge",
+      "lamp-of-nether-road"
+    ],
+    "image": "/echoes/effigy.webp"
+  },
+  "fallacy-of-no-return": {
+    "id": 6000060,
+    "name": "Fallacy of No Return",
+    "cost": 4,
+    "sonatas": [
+      "rejuvenating-glow"
+    ],
+    "image": "/echoes/fallacy-of-no-return.webp"
+  },
+  "feilian-beringal": {
+    "id": 6000043,
+    "name": "Feilian Beringal",
+    "cost": 4,
+    "sonatas": [
+      "sierra-gale"
+    ],
+    "image": "/echoes/feilian-beringal.webp"
+  },
+  "fleurdelys": {
+    "id": 6000106,
+    "name": "Fleurdelys",
+    "cost": 4,
+    "sonatas": [
+      "gusts-of-welkin",
+      "windward-pilgrimage"
+    ],
+    "image": "/echoes/fleurdelys.webp"
+  },
+  "forbidden-bastion": {
+    "id": 391090205,
+    "name": "Forbidden Bastion",
+    "cost": 4,
+    "sonatas": [
+      "song-of-feather-trace",
+      "heart-of-evil's-purge",
+      "lamp-of-nether-road"
+    ],
+    "image": "/echoes/forbidden-bastion.webp"
+  },
+  "glommoth": {
+    "id": 6000195,
+    "name": "Glommoth",
+    "cost": 4,
+    "sonatas": [
+      "trailblazing-star",
+      "wishes-of-quiet-snowfall"
+    ],
+    "image": "/echoes/glommoth.webp"
+  },
+  "hecate": {
+    "id": 6000085,
+    "name": "Hecate",
+    "cost": 4,
+    "sonatas": [
+      "empyrean-anthem"
+    ],
+    "image": "/echoes/hecate.webp"
+  },
+  "hyvatia": {
+    "id": 6000189,
+    "name": "Hyvatia",
+    "cost": 4,
+    "sonatas": [
+      "pact-of-neonlight-leap",
+      "rite-of-gilded-revelation"
+    ],
+    "image": "/echoes/hyvatia.webp"
+  },
+  "impermanence-heron": {
+    "id": 6000052,
+    "name": "Impermanence Heron",
+    "cost": 4,
+    "sonatas": [
+      "moonlit-clouds"
+    ],
+    "image": "/echoes/impermanence-heron.webp"
+  },
+  "inferno-rider": {
+    "id": 390080007,
+    "name": "Inferno Rider",
+    "cost": 4,
+    "sonatas": [
+      "molten-rift"
+    ],
+    "image": "/echoes/inferno-rider.webp"
+  },
+  "jue": {
+    "id": 6020067,
+    "name": "Jué",
+    "cost": 4,
+    "sonatas": [
+      "tidebreaking-courage",
+      "empyrean-anthem"
+    ],
+    "image": "/echoes/jue.webp"
+  },
+  "lady-of-the-sea": {
+    "id": 6000160,
+    "name": "Lady of the Sea",
+    "cost": 4,
+    "sonatas": [
+      "crown-of-valor"
+    ],
+    "image": "/echoes/lady-of-the-sea.webp"
+  },
+  "lampylumen-myriad": {
+    "id": 6000044,
+    "name": "Lampylumen Myriad",
+    "cost": 4,
+    "sonatas": [
+      "freezing-frost"
+    ],
+    "image": "/echoes/lampylumen-myriad.webp"
+  },
+  "lioness-of-glory": {
+    "id": 6000114,
+    "name": "Lioness of Glory",
+    "cost": 4,
+    "sonatas": [
+      "flaming-clawprint"
+    ],
+    "image": "/echoes/lioness-of-glory.webp"
+  },
+  "mech-abomination": {
+    "id": 6000048,
+    "name": "Mech Abomination",
+    "cost": 4,
+    "sonatas": [
+      "lingering-tunes"
+    ],
+    "image": "/echoes/mech-abomination.webp"
+  },
+  "mourning-aix": {
+    "id": 6000045,
+    "name": "Mourning Aix",
+    "cost": 4,
+    "sonatas": [
+      "celestial-light"
+    ],
+    "image": "/echoes/mourning-aix.webp"
+  },
+  "myriad-snare-rustfire-chassis": {
+    "id": 6000217,
+    "name": "Myriad Snare: Rustfire Chassis",
+    "cost": 4,
+    "sonatas": [
+      "heart-of-evil's-purge",
+      "lamp-of-nether-road"
+    ],
+    "image": "/echoes/myriad-snare-rustfire-chassis.webp"
+  },
+  "nameless-explorer": {
+    "id": 6000192,
+    "name": "Nameless Explorer",
+    "cost": 4,
+    "sonatas": [
+      "sound-of-true-name",
+      "reel-of-spliced-memories"
+    ],
+    "image": "/echoes/nameless-explorer.webp"
+  },
+  "nightmare-beringal": {
+    "id": 6000086,
+    "name": "Nightmare: Beringal",
+    "cost": 4,
+    "sonatas": [
+      "sierra-gale"
+    ],
+    "image": "/echoes/nightmare-beringal.webp"
+  },
+  "nightmare-crownless": {
+    "id": 6000090,
+    "name": "Nightmare: Crownless",
+    "cost": 4,
+    "sonatas": [
+      "havoc-eclipse"
+    ],
+    "image": "/echoes/nightmare-crownless.webp"
+  },
+  "nightmare-hecate": {
+    "id": 6000115,
+    "name": "Nightmare: Hecate",
+    "cost": 4,
+    "sonatas": [
+      "dream-of-the-lost"
+    ],
+    "image": "/echoes/nightmare-hecate.webp"
+  },
+  "nightmare-heron": {
+    "id": 6000087,
+    "name": "Nightmare: Heron",
+    "cost": 4,
+    "sonatas": [
+      "midnight-veil"
+    ],
+    "image": "/echoes/nightmare-heron.webp"
+  },
+  "nightmare-kelpie": {
+    "id": 6000113,
+    "name": "Nightmare: Kelpie",
+    "cost": 4,
+    "sonatas": [
+      "gusts-of-welkin",
+      "windward-pilgrimage"
+    ],
+    "image": "/echoes/nightmare-kelpie.webp"
+  },
+  "nightmare-mourning-aix": {
+    "id": 6000092,
+    "name": "Nightmare: Mourning Aix",
+    "cost": 4,
+    "sonatas": [
+      "eternal-radiance"
+    ],
+    "image": "/echoes/nightmare-mourning-aix.webp"
+  },
+  "nightmare-myriad": {
+    "id": 6000105,
+    "name": "Nightmare: Myriad",
+    "cost": 4,
+    "sonatas": [
+      "frosty-resolve",
+      "empyrean-anthem"
+    ],
+    "image": "/echoes/nightmare-myriad.webp"
+  },
+  "nightmare-rider": {
+    "id": 6000091,
+    "name": "Nightmare: Rider",
+    "cost": 4,
+    "sonatas": [
+      "molten-rift"
+    ],
+    "image": "/echoes/nightmare-rider.webp"
+  },
+  "nightmare-tempest-mephis": {
+    "id": 6000089,
+    "name": "Nightmare: Tempest Mephis",
+    "cost": 4,
+    "sonatas": [
+      "void-thunder",
+      "empyrean-anthem"
+    ],
+    "image": "/echoes/nightmare-tempest-mephis.webp"
+  },
+  "nightmare-thundering-mephis": {
+    "id": 6000088,
+    "name": "Nightmare: Thundering Mephis",
+    "cost": 4,
+    "sonatas": [
+      "void-thunder"
+    ],
+    "image": "/echoes/nightmare-thundering-mephis.webp"
+  },
+  "reactor-husk": {
+    "id": 6000190,
+    "name": "Reactor Husk",
+    "cost": 4,
+    "sonatas": [
+      "halo-of-starry-radiance",
+      "chromatic-foam"
+    ],
+    "image": "/echoes/reactor-husk.webp"
+  },
+  "reminiscence-adam-smasher": {
+    "id": 6000201,
+    "name": "Reminiscence: Adam Smasher",
+    "cost": 4,
+    "sonatas": [
+      "shadow-of-shattered-dreams"
+    ],
+    "image": "/echoes/reminiscence-adam-smasher.webp"
+  },
+  "reminiscence-denia": {
+    "id": 6000200,
+    "name": "Reminiscence: Denia",
+    "cost": 4,
+    "sonatas": [
+      "chromatic-foam"
+    ],
+    "image": "/echoes/reminiscence-denia.webp"
+  },
+  "reminiscence-fenrico": {
+    "id": 6000116,
+    "name": "Reminiscence: Fenrico",
+    "cost": 4,
+    "sonatas": [
+      "dream-of-the-lost",
+      "law-of-harmony"
+    ],
+    "image": "/echoes/reminiscence-fenrico.webp"
+  },
+  "sentry-construct": {
+    "id": 6020056,
+    "name": "Sentry Construct",
+    "cost": 4,
+    "sonatas": [
+      "frosty-resolve"
+    ],
+    "image": "/echoes/sentry-construct.webp"
+  },
+  "sigillum": {
+    "id": 6000191,
+    "name": "Sigillum",
+    "cost": 4,
+    "sonatas": [
+      "trailblazing-star"
+    ],
+    "image": "/echoes/sigillum.webp"
+  },
+  "tempest-mephis": {
+    "id": 6020062,
+    "name": "Tempest Mephis",
+    "cost": 4,
+    "sonatas": [
+      "empyrean-anthem"
+    ],
+    "image": "/echoes/tempest-mephis.webp"
+  },
+  "the-false-sovereign": {
+    "id": 6000121,
+    "name": "The False Sovereign",
+    "cost": 4,
+    "sonatas": [
+      "crown-of-valor"
+    ],
+    "image": "/echoes/the-false-sovereign.webp"
+  },
+  "thousand-puppet-pavilion": {
+    "id": 6000218,
+    "name": "Thousand-puppet pavilion",
+    "cost": 4,
+    "sonatas": [
+      "song-of-feather-trace"
+    ],
+    "image": "/echoes/thousand-puppet-pavilion.webp"
+  },
+  "threnodian-voidborne-construct": {
+    "id": 6000199,
+    "name": "Threnodian - Voidborne Construct",
+    "cost": 4,
+    "sonatas": [
+      "wishes-of-quiet-snowfall"
+    ],
+    "image": "/echoes/threnodian-voidborne-construct.webp"
+  },
+  "threnodian-leviathan": {
+    "id": 6000167,
+    "name": "Threnodian Leviathan",
+    "cost": 4,
+    "sonatas": [
+      "flamewings-shadow",
+      "thread-of-severed-fate"
+    ],
+    "image": "/echoes/threnodian-leviathan.webp"
+  },
+  "thundering-mephis": {
+    "id": 390080003,
+    "name": "Thundering Mephis",
+    "cost": 4,
+    "sonatas": [
+      "void-thunder"
+    ],
+    "image": "/echoes/thundering-mephis.webp"
+  },
+  "lorelei": {
+    "id": 6000082,
+    "name": "lorelei",
+    "cost": 4,
+    "sonatas": [
+      "midnight-veil"
+    ],
+    "image": "/echoes/lorelei.webp"
+  },
+  "capitaneus": {
+    "id": 6000104,
+    "name": "Capitaneus",
+    "cost": 3,
+    "sonatas": [
+      "gusts-of-welkin",
+      "eternal-radiance",
+      "windward-pilgrimage"
+    ],
+    "image": "/echoes/capitaneus.webp"
+  },
+  "corrosaurus": {
+    "id": 6000120,
+    "name": "Corrosaurus",
+    "cost": 3,
+    "sonatas": [
+      "flaming-clawprint",
+      "flamewings-shadow"
+    ],
+    "image": "/echoes/corrosaurus.webp"
+  },
+  "twin-nova-collapsar-blade": {
+    "id": 6000180,
+    "name": "Twin Nova Collapsar Blade",
+    "cost": 3,
+    "sonatas": [
+      "rite-of-gilded-revelation",
+      "trailblazing-star",
+      "sound-of-true-name"
+    ],
+    "image": "/echoes/twin-nova-collapsar-blade.webp"
+  },
+  "twin-nova-nebulous-cannon": {
+    "id": 6000179,
+    "name": "Twin Nova: Nebulous Cannon",
+    "cost": 3,
+    "sonatas": [
+      "rite-of-gilded-revelation",
+      "chromatic-foam"
+    ],
+    "image": "/echoes/twin-nova-nebulous-cannon.webp"
+  },
+  "voidwing-moth": {
+    "id": 6000198,
+    "name": "Voidwing Moth",
+    "cost": 3,
+    "sonatas": [
+      "reel-of-spliced-memories"
+    ],
+    "image": "/echoes/voidwing-moth.webp"
+  }
+}

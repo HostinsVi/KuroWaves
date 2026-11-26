@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router";
+import { useNavigate, Link } from "react-router";
 import { supabase } from "../lib/supabase";
 import Navbar from "../components/Navbar.jsx";
 import clist from "../data/charactersList.json";
@@ -82,10 +82,10 @@ const UserProfile = () => {
           {favorites.length > 0 ? (
             <div className="favorites-container">
               {favorites.map((character, index) => (
-                <div key={index} className="favorite-character">
+                <Link key={index} to={`/characters/${character.name.toLowerCase()}`} className="favorite-character">
                   <img src={character.image} alt={character.name} />
                   <h3>{character.name}</h3>
-                </div>
+                </Link>
               ))}
             </div>
           ) : (
